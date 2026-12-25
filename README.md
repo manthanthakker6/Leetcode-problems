@@ -47,6 +47,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0141-linked-list-cycle](https://github.com/manthanthakker6/Leetcode-problems/tree/main/0141-linked-list-cycle/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/manthanthakker6/Leetcode-problems/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0496-next-greater-element-i](https://github.com/manthanthakker6/Leetcode-problems/tree/main/0496-next-greater-element-i/) | Easy |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/manthanthakker6/Leetcode-problems/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/manthanthakker6/Leetcode-problems/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/manthanthakker6/Leetcode-problems/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/manthanthakker6/Leetcode-problems/tree/main/2385-amount-of-time-for-binary-tree-to-be-infected/) | Medium |
@@ -99,6 +100,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0134-gas-station](https://github.com/manthanthakker6/Leetcode-problems/tree/main/0134-gas-station/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/manthanthakker6/Leetcode-problems/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0496-next-greater-element-i](https://github.com/manthanthakker6/Leetcode-problems/tree/main/0496-next-greater-element-i/) | Easy |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/manthanthakker6/Leetcode-problems/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0950-reveal-cards-in-increasing-order](https://github.com/manthanthakker6/Leetcode-problems/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/manthanthakker6/Leetcode-problems/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 ## Monotonic Stack
@@ -115,6 +117,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0134-gas-station](https://github.com/manthanthakker6/Leetcode-problems/tree/main/0134-gas-station/) | Medium |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/manthanthakker6/Leetcode-problems/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/manthanthakker6/Leetcode-problems/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/manthanthakker6/Leetcode-problems/tree/main/1963-minimum-number-of-swaps-to-make-the-string-balanced/) | Medium |
 ## Queue
@@ -130,6 +133,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/manthanthakker6/Leetcode-problems/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0950-reveal-cards-in-increasing-order](https://github.com/manthanthakker6/Leetcode-problems/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/manthanthakker6/Leetcode-problems/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## Simulation
@@ -140,11 +144,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/manthanthakker6/Leetcode-problems/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/manthanthakker6/Leetcode-problems/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/manthanthakker6/Leetcode-problems/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0239-sliding-window-maximum](https://github.com/manthanthakker6/Leetcode-problems/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/manthanthakker6/Leetcode-problems/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 ## Monotonic Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
